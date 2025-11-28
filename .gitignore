@@ -1,0 +1,44 @@
+# Node (if any node-based tools)
+node_modules/
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# IDEs
+.idea/
+
+# Logs
+*.log
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local config (if you store credentials locally, do not commit them)
+.env.local
+
+# Ignore system specific files
+*.swp

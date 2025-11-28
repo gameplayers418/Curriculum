@@ -1,0 +1,151 @@
+/* styles.css — clean, minimal portfolio (mobile-first) */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#0b0b0b;
+  --muted:#6b7280;
+  --accent:#0b72ff; /* brighter blue accent */
+  --radius:12px;
+  --container-padding:1rem;
+}
+/* Dark theme variables (applied when body has .dark) */
+body.dark{
+  --bg:#0b1220;
+  --surface:#0f1724;
+  --text:#e6eef8;
+  --muted:#94a3b8;
+  --accent:#3b82f6;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  scroll-behavior:smooth;
+}
+.container{max-width:1100px;margin:0 auto;padding:clamp(1rem,3vw,2rem)}
+
+/* Header / Nav */
+.site-header{position:sticky;top:0;z-index:40;background:var(--bg);box-shadow:0 6px 20px rgba(15,23,36,0.06);}
+body.dark .site-header{background:var(--surface);box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+.nav{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:0.5rem 0}
+.brand{font-weight:700;color:var(--text);text-decoration:none}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;gap:0.75rem;align-items:center}
+.nav-link{color:var(--muted);text-decoration:none;padding:0.35rem 0.5rem;border-radius:8px}
+.nav-link:hover{color:var(--text);background:rgba(15,23,36,0.03)}
+.nav-actions{display:flex;align-items:center;gap:0.5rem}
+.theme-toggle{background:transparent;border:1px solid transparent;padding:0.35rem;border-radius:8px;cursor:pointer}
+
+/* Mobile nav toggle */
+.nav-toggle{display:none}
+@media (max-width:800px){
+  .nav-list{position:absolute;right:1rem;top:64px;background:var(--surface);flex-direction:column;padding:0.5rem;border-radius:10px;display:none;box-shadow:0 6px 20px rgba(2,6,23,0.08)}
+  .nav-toggle{display:inline-block}
+  .nav-list.open{display:flex}
+}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center;padding:2.5rem 0}
+.badge{display:inline-block;background:linear-gradient(90deg,var(--accent),#6ea8fe33);color:var(--accent);padding:0.25rem 0.5rem;border-radius:999px;font-weight:600;font-size:0.85rem}
+.hero-left h1{font-size:clamp(1.6rem,4.8vw,2.6rem);margin:0 0 0.5rem}
+.subhead{color:var(--muted);margin:0 0 1rem}
+.hero-ctas{display:flex;gap:0.75rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.6rem 0.9rem;border-radius:10px;border:1px solid transparent;background:transparent;color:var(--text);text-decoration:none;cursor:pointer}
+.btn.small{padding:0.35rem 0.6rem;border-radius:8px}
+.btn.primary{background:var(--accent);color:white;box-shadow:0 8px 22px rgba(11,114,255,0.12)}
+.btn:hover{transform:translateY(-1px);transition:transform 120ms ease}
+
+.profile-card{width:100%;max-width:380px;border-radius:var(--radius);overflow:hidden;background:var(--surface);padding:0.75rem;box-shadow:0 8px 30px rgba(15,23,36,0.06)}
+.profile-image{width:100%;height:auto;display:block;border-radius:8px}
+
+@media(min-width:900px){
+  .hero{grid-template-columns:1fr 360px}
+}
+
+/* Sections */
+.section{padding:1.5rem 0;border-top:1px solid rgba(15,23,36,0.04)}
+body.dark .section{border-top:1px solid rgba(255,255,255,0.03)}
+.section h2{margin:0 0 1rem;font-size:1.25rem}
+.about-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.details dt{font-weight:600}
+
+@media(min-width:700px){
+  .about-grid{grid-template-columns:2fr 1fr}
+}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.skill-group h3{margin:0 0 0.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:0.5rem}
+.badge-pill{background:rgba(15,23,36,0.04);padding:0.35rem 0.6rem;border-radius:999px;font-weight:600;color:var(--text);display:inline-flex;align-items:center;gap:0.5rem}
+
+/* Skill icons inside badges */
+.skill-icon{width:20px;height:20px;display:inline-block;vertical-align:middle;margin-right:0.4rem;border-radius:4px;background:transparent}
+.skill-svg{width:20px;height:20px;display:inline-block;vertical-align:middle;margin-right:0.45rem}
+.badge-pill svg {flex: 0 0 20px}
+.badge-pill svg circle{transition:fill 160ms ease}
+.badge-pill:hover svg circle{fill:var(--accent)}
+
+@media(min-width:700px){
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Experience timeline */
+.timeline{display:grid;gap:1rem}
+.exp-card{background:var(--surface);padding:1rem;border-radius:12px}
+.exp-card .meta{color:var(--muted);font-size:0.9rem;margin:0.25rem 0 0.75rem}
+
+/* Projects */
+.projects-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.project-card{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;background:var(--surface);box-shadow:0 8px 24px rgba(15,23,36,0.04)}
+.project-media{height:140px;display:flex;align-items:center;justify-content:center}
+.project-body{padding:1rem}
+.project-title{margin:0 0 0.5rem}
+.project-meta{color:var(--muted);font-size:0.9rem;margin-bottom:0.5rem}
+.project-ctas{display:flex;gap:0.5rem}
+
+.project-image{width:100%;height:100%;object-fit:cover;display:block;border-radius:6px}
+
+/* Contact form distinctive inputs */
+.contact-form input,.contact-form textarea{padding:0.8rem;border-radius:12px;border:1px solid rgba(15,23,36,0.08);background:#ffffff;box-shadow:0 6px 18px rgba(11,22,40,0.04);font-size:0.95rem}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:var(--muted)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;box-shadow:0 8px 28px rgba(11,114,255,0.12);border-color:var(--accent)}
+
+@media(min-width:900px){
+  .projects-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.contact-form{display:flex;flex-direction:column;gap:0.5rem}
+.contact-form input,.contact-form textarea{padding:0.6rem;border-radius:8px;border:1px solid rgba(0,0,0,0.06);background:transparent}
+.contact-info{padding:1rem;background:transparent}
+.form-actions{display:flex;gap:0.5rem;margin-top:0.5rem}
+.form-status{color:var(--muted);margin-top:0.5rem}
+
+@media(min-width:900px){
+  .contact-grid{grid-template-columns:2fr 1fr}
+}
+
+/* Footer */
+.site-footer{padding:2rem 0;text-align:center;color:var(--muted)}
+
+/* Active nav link */
+.nav-link.active{color:var(--accent);font-weight:700}
+
+/* Utility */
+.text-muted{color:var(--muted)}
+
+/* small polished touches */
+.btn:focus,.nav-link:focus,.theme-toggle:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none}
+}

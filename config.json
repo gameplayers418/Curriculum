@@ -1,0 +1,43 @@
+{
+  "site":{
+    "name":"Your Name",
+    "title":"Senior Software Engineer & Technical Leader",
+    "subhead":"Delivering scalable solutions, mentoring engineering teams, and driving product-quality outcomes.",
+    "badge":"Open to remote opportunities",
+    "resume":"/resume.pdf",
+    "github":"https://github.com/your-username",
+    "linkedin":"https://linkedin.com/in/your-profile",
+    "email":"you@example.com"
+  },
+  "about":{
+    "paragraph":"I am a results-driven software engineer with experience building robust, performant applications and leading engineering teams to deliver high-impact products.",
+    "highlights":[
+      "10+ years delivering backend and frontend systems",
+      "Proven track record of mentoring and scaling teams",
+      "Strong focus on quality, testing, and observability"
+    ],
+    "location":"Remote / City, Country",
+    "availability":"Open to full-time & consulting"
+  },
+  "skills":[
+    {"category":"Languages","items":[{"name":"JavaScript","abbr":"JS","color":"#F7DF1E"},{"name":"TypeScript","abbr":"TS","color":"#3178C6"},{"name":"Python","abbr":"Py","color":"#3776AB"},{"name":"Go","abbr":"Go","color":"#00ADD8"}]},
+    {"category":"Frameworks","items":[{"name":"React","abbr":"Re","color":"#61DAFB"},{"name":"Node.js","abbr":"Nd","color":"#339933"},{"name":"Express","abbr":"Ex","color":"#000000"},{"name":"Django","abbr":"Dj","color":"#092E20"}]},
+    {"category":"Tools","items":[{"name":"Docker","abbr":"Dk","color":"#2496ED"},{"name":"Kubernetes","abbr":"K8","color":"#326CE5"},{"name":"Git","abbr":"Git","color":"#F05032"},{"name":"CI/CD","abbr":"CI","color":"#2088FF"}]},
+    {"category":"Cloud","items":[{"name":"AWS","abbr":"AWS","color":"#FF9900"},{"name":"GCP","abbr":"GCP","color":"#4285F4"},{"name":"Azure","abbr":"Az","color":"#0078D4"}]}
+  ],
+  "experience":[
+    {"role":"Staff Engineer","company":"ExampleTech","start":"2022","end":"2025","location":"Remote","bullets":["Led migration to microservices reducing latency by 40%.","Established observability and SLO-driven practices.","Coached engineers and introduced technical career paths."]},
+    {"role":"Software Engineer","company":"Acme Co.","start":"2018","end":"2022","location":"City","bullets":["Built scalable backend services in Node.js and TypeScript.","Improved API throughput and reduced error rates.","Collaborated with product to ship KPI-driven features."]},
+    {"role":"QA Tester","company":"TestWorks","start":"2015","end":"2018","location":"City","bullets":["Developed automated end-to-end test suites.","Designed test plans and improved release stability.","Introduced test automation into CI pipelines."]}
+  ],
+  "projects":[
+    {"name":"Project Alpha","desc":"A concise description of the project, what problem it solves, and the impact.","tech":"React · Node · PostgreSQL","code":"#","demo":"#","image":"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='360' viewBox='0 0 800 360'><rect fill='%23DCEEFF' width='100%' height='100%'/><g><rect x='28' y='28' width='744' height='304' rx='12' fill='%23C7E0FF'/></g><text x='50%' y='45%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%23324B64' font-size='28'>Project Alpha</text><text x='50%' y='62%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%23587A92' font-size='14'>Simulated project image</text></svg>"},
+    {"name":"Project Beta","desc":"Short summary emphasizing technical challenges solved and results.","tech":"TypeScript · Serverless · DynamoDB","code":"#","demo":"#","image":"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='360' viewBox='0 0 800 360'><rect fill='%23EDE9FF' width='100%' height='100%'/><g><rect x='28' y='28' width='744' height='304' rx='12' fill='%23DDD6FF'/></g><text x='50%' y='45%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%29314B6A' font-size='28'>Project Beta</text><text x='50%' y='62%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%237A6E9A' font-size='14'>Simulated project image</text></svg>"},
+    {"name":"Project Gamma","desc":"Infrastructure improvements and CI/CD work that improved reliability and developer velocity.","tech":"Docker · Kubernetes · Terraform","code":"#","demo":"#","image":"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='360' viewBox='0 0 800 360'><rect fill='%23FFF3E0' width='100%' height='100%'/><g><rect x='28' y='28' width='744' height='304' rx='12' fill='%23FFE8C7'/></g><text x='50%' y='45%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%234D3B1A' font-size='28'>Project Gamma</text><text x='50%' y='62%' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Segoe UI,Arial' fill='%23736A5A' font-size='14'>Simulated project image</text></svg>"}
+  ],
+  "contact":{
+    "email":"you@example.com",
+    "linkedin":"https://linkedin.com/in/your-profile",
+    "github":"https://github.com/your-username"
+  }
+}
